@@ -11,6 +11,11 @@ Commit grain: DDE integration merged several upstream commits; we list the
 salient units (monorepo merge, integration feature work, CLI support, docs
 migration, version bump) separately.
 
+## [Unreleased]
+
+### Changed
+- DGE `dge-session` Step 5 (ja/en): re-read the selected character files right before writing the dialogue, keep each character's own voice and catchphrase, and check voice / catchphrases / stage directions after writing. Small models in long sessions were flattening every character into the same polite tone with no stage directions (#40). The English skill also gains the dramatic-expression (stage direction) guidance the Japanese one already had.
+
 ## [4.2.0] - 2026-04-09
 
 ### Added

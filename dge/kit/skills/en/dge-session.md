@@ -85,9 +85,21 @@ Show recommended set + custom characters. quick: display only. design-review / b
 **After confirmation, read selected characters' individual files.** Built-in: use `dge/characters/{name}.md` for both locales; if `dge/` is unavailable, fall back to `kit/characters/{name}.md` for ja or `kit/characters/en/{name}.md` for en. Custom: `dge/custom/characters/{name}.md`
 
 ### Step 5: Dialogue generation
+**Re-read right before writing**: Just before you start the dialogue, read the selected characters' individual files again (even if you read them in Step 4). Reading other material after Step 4 tends to push out the voice, catchphrase and body-language instructions (in one long session with a small model, every character spoke in the same polite meeting tone and there were zero stage directions). After re-reading, write one line per character with their voice, catchphrase / verbal tic, and gestus (physical habit; if none, a gesture that fits the personality), then start the dialogue. This list does not need to be saved.
+**Voice and catchphrases**:
+  - Do not give everyone the same voice. Use each character file's voice as is (rude, sarcastic, laid-back, blunt, ...); do not flatten it into polite meeting speech.
+  - Put each character's catchphrase or verbal tic in that character's first or last line at least once. If the character file says to end with a line, put it in that character's last line.
 Narrator → Character dialogue → `→ Gap found:` or `→ Idea:` markers.
+**Dramatic expression (non-verbal)**: Prefer letting body, emotion and atmosphere speak instead of a line.
+  - Notation: italic stage directions `*Does something.*`
+  - When: silence, laughter, anger, fluster, walking out, the moment someone notices something
+  - Examples: `*Folds arms and looks out the window.*` `*Closes the file and stands up.*` `*Doubles over laughing.*`
 **Response obligation**: When Character A makes a point, another Character B must respond with agree/disagree/defer. No one-way drive-by critiques. Clashes between responses produce deeper Gaps.
-**Evaluation axis**: Each character must critique along their `axis:` field, not just personality. Use the judgment criteria, not just the tone.
+**Evaluation axis**: Each character must critique along their `axis:` field, not just personality. Use the judgment criteria, not just the tone. If a character file has `status:` or `gestus:`, reflect them to give the character presence and physicality.
+**Check after writing** (before Step 6; if anything fails, rewrite that part):
+  - [ ] Each character's voice matches the character file. You can tell who is speaking with the names hidden.
+  - [ ] Each character's catchphrase or verbal tic appears at least once.
+  - [ ] There is at least one stage direction `*Does something.*`.
 If auto_merge true, simultaneously launch isolated subagent (Agent tool, isolation: worktree) for plain LLM review in background.
 
 ### Step 6: Structuring
